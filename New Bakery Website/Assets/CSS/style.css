@@ -1,0 +1,176 @@
+:root{
+    --text-sub-heading:#E9BD8C;
+    --btn-primary:#933C24;
+    --btn-primary-hover:#9d3113;
+     --btn-active-primary: #742f1d;
+     --nav-text:#5D5D5D;
+     --about-text:#F5F5F5;
+     --bs-explore:#B9B9B9;
+     --bs-icons:#E9BD8C;
+     --bs-copyright:#737373;
+}
+
+body{
+    font-family: "Inter";
+}
+
+.header-text{
+    font-family:"Sansita Swashed";
+    font-size: 3rem;
+}
+.header-section{
+    background-image: url("../Images/Rectangle\ 10.png");
+    height: 100vh;
+    background-repeat:no ;
+    background-size:cover ;
+    background-position:bottom ;
+}
+.h-sub-heading{
+    color:var(--text-sub-heading);
+    font-family: "Inter";
+    font-size: 1.4rem;
+}
+.btn-primary{
+    --bs-btn-bg: var(--btn-primary);
+    --bs-btn-border-color:var(--btn-primary);
+    --bs-btn-hover-bg:var(--btn-primary-hover);
+    --bs-btn-hover-border-color:var(--btn-primary-hover);
+     --bs-btn-active-bg: var(--btn-active-primary);
+    --bs-btn-active-border-color: var(--btn-active-primary);
+
+}
+.header-learn-more{
+    color:var(--text-sub-heading);
+    font-weight: 500;
+    text-decoration: none;
+}
+.home-clr{
+    color:var(--text-sub-heading);
+    --bs-nav-link-hover-color:var(--text-sub-heading);
+    --bs-nav-link-hover-border-color:var(--btn-active-primary);
+    
+}
+.top-products{
+    font-family: "Sansita Swashed";
+    font-size: 3.5rem;
+    font-weight: SemiBold;
+}
+@media(max-width:786px)  {
+    .top-products{
+        font-size: 2.8rem;
+    }
+    
+}
+@media(max-width:576px)  {
+    .top-products{
+        font-size: 2.1rem;
+    }
+    
+}
+.product-1{
+    height: 300px;
+    background-image: url("../Images/Topproducts/background.png");
+    background-size: cover;
+}
+.product-1 img{
+    height: 200px;
+}
+.discount-section{
+    background-image: url("../Images/discount\ bg.png");
+    height: 400px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+.header-discount{
+    font-size: 2rem;
+    font-family: "Sansita Swashed";
+    color: var(--btn-primary);
+}
+.explore{
+    font-family: "Sansita Swashed";
+}
+.home-clr{
+color: var(--nav-text);
+}
+.img-height{
+    height: 300px;
+}
+.about-section{
+    background-image: url("../Images/background.png");
+    margin-top: 50px;
+     height: 400px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+.about{
+    color: var(--about-text);
+    font-family: "Sansita Swashed";
+    margin-top: 60px;
+
+}
+.about-text{
+    color: var(--about-text);
+
+}
+.feature-products{
+    margin-top: 60px;
+}
+.treat-text{
+      font-family: "Sansita Swashed";
+}
+.footer-section{
+    background-image: url("../Images/footer.png");
+      margin-top: 50px;
+     height: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+@media(max-width:786px)  {
+    .footer-section{
+        height:1000px ;
+    }
+    
+}
+@media(max-width:576px)  {
+    .footer-section{
+        height: 1000px;
+    }
+    
+}
+.icons{
+    color: var(--bs-icons);
+}
+.nav-img{
+    margin-left: 150px;
+}
+.about-us{
+    color: var(--bs-icons);
+    margin-top: 50px;
+}
+.explore-footer{
+    margin-left: 300px;
+}
+.date{
+    color: var(--bs-icons);
+}
+.end{
+    margin-left: 10px;
+}
+.end1{
+    margin-top: 8px;
+    margin-left: 10px;
+}
+.copy-right{
+     color: var(--bs-copyright); 
+     margin-top: 50px;
+     margin-left: 330px;
+     width: 350px;
+      
+
+    
+   
+    
+}
